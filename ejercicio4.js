@@ -36,6 +36,7 @@ if (Number.isNaN(c)) {
     flagFormatoOk = false;
 }
 
+
 if (flagFormatoOk) {
 
     if (a < 0) {
